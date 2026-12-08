@@ -6,7 +6,13 @@
 
 ## 界面预览
 
-![Teamwork 办公室实时运行截图](assets/preview.png)
+### 真实 `/teamwork` 多智能体直连监控（8 个工位工作中 + 7 个茶水间/花园摸鱼）
+
+![Teamwork 办公室真实多智能体直连监控截图](assets/preview-live.jpg)
+
+### 内置演示/沙盒模式预览
+
+![Teamwork 办公室沙盒模式运行截图](assets/preview.png)
 
 ---
 
@@ -43,7 +49,8 @@ teamwork-office/
 ├── assets/
 │   ├── logo.png            # 512x512 像素风透明背景应用 Logo
 │   ├── logo.svg            # 128x128 像素风矢量徽章 Logo（备用）
-│   └── preview.png         # 实机运行界面预览截图
+│   ├── preview-live.jpg    # 真实 /teamwork 多智能体直连监控截图
+│   └── preview.png         # 内置演示/沙盒模式运行截图
 ├── src/
 │   ├── shared/             # 共享类型、数据目录解析、隐私脱敏器、状态机、演示剧本
 │   ├── hook/               # 并发安全 Hook 事件落盘接收器
