@@ -1,6 +1,12 @@
-# Teamwork 办公室 (`teamwork-office`)
+<div align="center">
+  <img src="assets/logo.png" alt="Teamwork Office Logo" width="128" height="128" />
+  <h1>Teamwork 办公室 (<code>teamwork-office</code>)</h1>
+  <p>适用于 Antigravity 的原生 MCP App 像素风多智能体协同可视化插件：有几个智能体在工作，工位上就出现几个智能体，实时展示输入输出，没干活就去茶水间摸鱼或去室外花园散步。</p>
+</div>
 
-> 适用于 Antigravity 的原生 MCP App 像素风多智能体协同可视化插件：实时展示 `/teamwork` 主会话与子代理的工作工位、输入输出摘要与空闲摸鱼/散步动态。
+## 界面预览
+
+![Teamwork 办公室实时运行截图](assets/preview.png)
 
 ---
 
@@ -35,7 +41,9 @@ teamwork-office/
 ├── mcp_config.json         # MCP Server 启动配置（${PLUGIN_ROOT} / ${PLUGIN_DATA}）
 ├── hooks.json              # 生命周期 Hook 声明（含安全拆分策略）
 ├── assets/
-│   └── logo.svg            # 128x128 像素风矢量徽章 Logo
+│   ├── logo.png            # 512x512 像素风透明背景应用 Logo
+│   ├── logo.svg            # 128x128 像素风矢量徽章 Logo（备用）
+│   └── preview.png         # 实机运行界面预览截图
 ├── src/
 │   ├── shared/             # 共享类型、数据目录解析、隐私脱敏器、状态机、演示剧本
 │   ├── hook/               # 并发安全 Hook 事件落盘接收器

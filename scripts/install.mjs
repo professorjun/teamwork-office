@@ -12,6 +12,7 @@ export const REQUIRED_PLUGIN_FILES = [
   "mcp_config.json",
   "hooks.json",
   "README.md",
+  "assets/logo.png",
   "assets/logo.svg",
   "dist/server.mjs",
   "dist/hook.mjs",
