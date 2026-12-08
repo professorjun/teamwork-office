@@ -1,15 +1,46 @@
 {
   "name": "teamwork-office",
   "version": "0.1.0",
-  "private": true,
+  "description": "Antigravity 原生 MCP App 像素风 /teamwork 多智能体协同可视化插件：动态工位、实时输入输出与空闲摸鱼散步。",
+  "license": "MIT",
   "type": "module",
+  "keywords": [
+    "antigravity",
+    "mcp",
+    "mcp-app",
+    "teamwork",
+    "multi-agent",
+    "pixel-art",
+    "visualizer"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/professorjun/teamwork-office.git"
+  },
+  "homepage": "https://github.com/professorjun/teamwork-office#readme",
+  "bin": {
+    "teamwork-office": "bin/cli.mjs"
+  },
+  "files": [
+    "bin/",
+    "dist/",
+    "scripts/install.mjs",
+    "assets/logo.png",
+    "assets/logo.svg",
+    "plugin.json",
+    "mcp_config.json",
+    "hooks.json",
+    "README.md"
+  ],
   "engines": {
     "node": ">=22.13"
   },
   "scripts": {
+    "prepare": "node scripts/build.mjs",
+    "prepublishOnly": "npm run typecheck && npm run build && npm test",
     "typecheck": "tsc --noEmit",
     "build": "node scripts/build.mjs",
-    "test": "node --test tests/m1-*.test.ts tests/m2-*.test.ts tests/m3-build-and-csp.test.ts",
+    "test": "node --test tests/m1-*.test.ts tests/m2-*.test.ts tests/m3-build-and-csp.test.ts tests/m3-cli.test.ts",
     "test:e2e": "node tests/m3-ui-e2e.mjs",
     "install:local": "node scripts/install.mjs"
   },

@@ -51,6 +51,8 @@ teamwork-office/
 │   ├── logo.svg            # 128x128 像素风矢量徽章 Logo（备用）
 │   ├── preview-live.jpg    # 真实 /teamwork 多智能体直连监控截图
 │   └── preview.png         # 内置演示/沙盒模式运行截图
+├── bin/
+│   └── cli.mjs             # npx / npm 一键安装与卸载 CLI 入口
 ├── src/
 │   ├── shared/             # 共享类型、数据目录解析、隐私脱敏器、状态机、演示剧本
 │   ├── hook/               # 并发安全 Hook 事件落盘接收器
@@ -65,13 +67,31 @@ teamwork-office/
 
 ---
 
-## 快速开始：构建、测试、沙盒预览与一键部署
+## 快速开始：一键安装（`npx`）或源码构建
 
 ### 环境要求
 - Node.js `>= 22.13`（推荐 `v24.x`）
 - npm
 
-### 1. 安装依赖与类型检查
+### 方式一：一行 `npx` 一键安装（推荐，免克隆源码）
+```bash
+# 直接从 GitHub 拉取、构建并安装到 ~/.gemini/config/plugins/teamwork-office/
+npx github:professorjun/teamwork-office
+
+# 仅预演校验（不写入磁盘）
+npx github:professorjun/teamwork-office --dry-run
+
+# 安装到自定义目录
+npx github:professorjun/teamwork-office --target /path/to/plugins/teamwork-office
+
+# 安全卸载已安装插件
+npx github:professorjun/teamwork-office uninstall
+```
+> 安装完成后，Antigravity 会自动发现插件，在右侧边栏 **`+`** 菜单或左侧全局视图打开 **Teamwork 办公室** 即可使用（若发布到 npmjs 后，亦支持 `npx teamwork-office`）。
+
+### 方式二：从源码本地构建、测试与部署
+
+#### 1. 安装依赖与类型检查
 ```bash
 npm install
 npm run typecheck
