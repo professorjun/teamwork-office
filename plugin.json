@@ -1,0 +1,12 @@
+{
+  "name": "teamwork-office",
+  "displayName": "Teamwork 办公室",
+  "version": "0.1.0",
+  "description": "像素风多智能体协同可视化插件：实时展示 /teamwork 智能体工位工作状态、输入输出流与空闲摸鱼散步动态。",
+  "logo": "assets/logo.svg",
+  "suggestedPrompts": [
+    "在侧边栏打开 Teamwork 办公室监控当前协同状态",
+    "在全局视图打开 Teamwork 办公室并查看智能体详情",
+    "切换到演示沙盒模式预览多智能体办公与摸鱼流程"
+  ]
+}

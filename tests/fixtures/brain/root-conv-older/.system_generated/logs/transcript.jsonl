@@ -1,0 +1,2 @@
+{"step_index":0,"source":"USER","type":"USER_INPUT","status":"DONE","created_at":"2026-12-08T07:00:00Z","content":"<USER_REQUEST>\n旧会话历史记录：检查 README.md 文档格式\n</USER_REQUEST>"}
+{"step_index":1,"source":"MODEL","type":"PLANNER_RESPONSE","status":"DONE","created_at":"2026-12-08T07:00:05Z","model":"gemini-2.5-flash","input_tokens":100,"cache_read_tokens":0,"output_tokens":40,"content":"README.md 格式检查完成。"}

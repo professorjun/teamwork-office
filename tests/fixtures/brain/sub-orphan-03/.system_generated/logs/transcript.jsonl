@@ -1,0 +1,2 @@
+{"step_index":0,"source":"SYSTEM","type":"SYSTEM_MESSAGE","status":"DONE","created_at":"2026-12-08T08:00:07Z","content":"<SYSTEM_MESSAGE>\n[Message] timestamp=2026-12-08T08:00:07Z sender=root-conv-active priority=MESSAGE_PRIORITY_HIGH content=作为独立发现的孤儿节点，通过 SYSTEM_MESSAGE 与 messages/*.json 关联主会话。\n</SYSTEM_MESSAGE>"}
+{"step_index":1,"source":"MODEL","type":"PLANNER_RESPONSE","status":"DONE","created_at":"2026-12-08T08:00:08Z","model":"gemini-2.5-flash","input_tokens":220,"cache_read_tokens":0,"output_tokens":80,"content":"正在核对测试覆盖率。"}

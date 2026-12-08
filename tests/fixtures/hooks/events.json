@@ -1,0 +1,68 @@
+[
+  {
+    "eventName": "SessionStart",
+    "payload": {
+      "conversationId": "root-conv-active",
+      "sessionId": "sess-1",
+      "workspacePaths": ["d:\\Google Antigravity\\ai-office-share"],
+      "transcriptPath": "C:\\SHOULD_NEVER_BE_OPENED\\transcript.jsonl",
+      "modelName": "gemini-2.5-pro",
+      "timestamp": 1765180800000
+    }
+  },
+  {
+    "eventName": "PreInvocation",
+    "payload": {
+      "conversationId": "sub-orphan-03",
+      "invocationNum": 2,
+      "hookEventName": "PreInvocation",
+      "timestamp": 1765180808500
+    }
+  },
+  {
+    "eventName": "PreToolUse",
+    "payload": {
+      "conversationId": "sub-arch-01",
+      "toolCall": {
+        "id": "call-1",
+        "name": "run_command",
+        "args": {
+          "CommandLine": "node --test --token=secret123456"
+        }
+      },
+      "timestamp": 1765180809000
+    }
+  },
+  {
+    "eventName": "PostToolUse",
+    "payload": {
+      "conversationId": "sub-arch-01",
+      "toolCall": {
+        "id": "call-1",
+        "name": "run_command",
+        "args": {
+          "CommandLine": "node --test"
+        }
+      },
+      "error": "exit status 1",
+      "timestamp": 1765180810000
+    }
+  },
+  {
+    "eventName": "PostInvocation",
+    "payload": {
+      "conversationId": "sub-orphan-03",
+      "invocationNum": 2,
+      "timestamp": 1765180810500
+    }
+  },
+  {
+    "eventName": "Stop",
+    "payload": {
+      "conversationId": "sub-pixel-02",
+      "terminationReason": "NO_TOOL_CALL",
+      "fullyIdle": true,
+      "timestamp": 1765180811000
+    }
+  }
+]

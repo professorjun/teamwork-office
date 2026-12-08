@@ -1,0 +1,24 @@
+{
+  "name": "teamwork-office",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=22.13"
+  },
+  "scripts": {
+    "typecheck": "tsc --noEmit",
+    "build": "node scripts/build.mjs",
+    "test": "node --test tests/m1-*.test.ts tests/m2-*.test.ts tests/m3-build-and-csp.test.ts",
+    "test:e2e": "node tests/m3-ui-e2e.mjs",
+    "install:local": "node scripts/install.mjs"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/ext-apps": "^1.0.0"
+  },
+  "devDependencies": {
+    "esbuild": "^0.25.0",
+    "typescript": "^5.8.0",
+    "@types/node": "^22.0.0"
+  }
+}

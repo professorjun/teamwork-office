@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Teamwork 办公室</title>
+  <style>/*__INLINE_STYLE__*/</style>
+</head>
+<body>
+  <div id="app-shell" class="app-shell">
+    <header class="toolbar">
+      <div class="toolbar-brand">
+        <span class="brand-dot" aria-hidden="true"></span>
+        <span class="brand-title">Teamwork 办公室</span>
+        <span id="bridge-mode-pill" class="mode-pill">沙盒模式</span>
+      </div>
+
+      <div id="status-badge" class="status-badge" aria-live="polite">
+        工作中 0 / 摸鱼中 0 / 工位数 0
+      </div>
+
+      <div class="toolbar-controls">
+        <label class="select-wrap" for="session-select">
+          <span class="sr-only">切换会话树</span>
+          <select id="session-select" class="session-select" title="切换监控的会话树">
+            <option value="">加载会话中…</option>
+          </select>
+        </label>
+
+        <button id="btn-demo-toggle" type="button" class="ctrl-btn active" aria-pressed="true">
+          演示/沙盒：开
+        </button>
+
+        <button id="btn-redact-toggle" type="button" class="ctrl-btn" aria-pressed="false">
+          隐私脱敏：关
+        </button>
+
+        <button id="btn-theme-toggle" type="button" class="ctrl-btn" data-theme-override="auto">
+          主题：跟随宿主
+        </button>
+      </div>
+    </header>
+
+    <section id="demo-bar" class="demo-bar" aria-label="演示剧本控制条">
+      <div class="demo-info">
+        <span class="demo-tag">剧本回放</span>
+        <span id="demo-step-label" class="demo-step-label">第 1 幕 / 共 6 幕</span>
+      </div>
+      <div class="demo-actions">
+        <button id="btn-demo-prev" type="button" class="demo-btn">上一幕</button>
+        <button id="btn-demo-play" type="button" class="demo-btn">自动播放</button>
+        <button id="btn-demo-next" type="button" class="demo-btn primary">下一幕</button>
+        <button id="btn-demo-wake" type="button" class="demo-btn accent">唤醒摸鱼成员</button>
+      </div>
+    </section>
+
+    <main class="workspace">
+      <div id="canvas-scroll" class="canvas-scroll">
+        <canvas id="office-canvas"></canvas>
+      </div>
+      <aside id="detail-drawer" class="detail-drawer" aria-hidden="true"></aside>
+    </main>
+  </div>
+  <script>/*__INLINE_SCRIPT__*/</script>
+</body>
+</html>
