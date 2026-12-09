@@ -1,7 +1,18 @@
 <div align="center">
   <img src="assets/logo.png" alt="Teamwork Office Logo" width="128" height="128" />
   <h1>Teamwork 办公室 (<code>teamwork-office</code>)</h1>
-  <p>适用于 Antigravity 的原生 MCP App 像素风多智能体协同可视化插件：有几个智能体在工作，工位上就出现几个智能体，实时展示输入输出，没干活就去茶水间摸鱼或去室外花园散步。</p>
+  <p><strong>Pixel-art MCP App visualizer for Antigravity <code>/teamwork</code> multi-agents</strong></p>
+  <p>有几个智能体在工作，工位上就出现几个智能体，实时展示输入输出；没干活就去茶水间喝咖啡摸鱼，或推门去室外花园散步。</p>
+  <p>
+    <img src="https://img.shields.io/badge/Antigravity-MCP%20App-3b82f6?style=flat-square" alt="Antigravity MCP App" />
+    <img src="https://img.shields.io/badge/Node.js-%3E%3D22.13-22c55e?style=flat-square" alt="Node.js >= 22.13" />
+    <img src="https://img.shields.io/badge/TypeScript-5.8-3178c6?style=flat-square" alt="TypeScript" />
+    <img src="https://img.shields.io/badge/CSP-Zero%20CDN%20Offline-8b5cf6?style=flat-square" alt="Strict Offline CSP" />
+    <img src="https://img.shields.io/badge/License-MIT-f59e0b?style=flat-square" alt="License MIT" />
+  </p>
+  <p>
+    <code>npx github:professorjun/teamwork-office</code>
+  </p>
 </div>
 
 ## 界面预览
